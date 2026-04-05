@@ -1,0 +1,5 @@
+gewechat
+requests
+flask
+python-dotenv
+schedule
